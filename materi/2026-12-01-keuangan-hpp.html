@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minggu 2, Hari 1 — HPP (Harga Pokok Penjualan) — Materi Belajar Maestro</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<p><a href="../index.html">← Semua materi</a></p>
+<span class="badge b-keuangan">Keuangan Bisnis · Selasa, 1 Desember 2026</span>
+<h1>Minggu 2, Hari 1 — HPP (Harga Pokok Penjualan)</h1>
+
+<h2>1. Istilah hari ini</h2>
+<p><strong>HPP (Harga Pokok Penjualan)</strong> adalah <strong>total biaya langsung untuk membuat atau membeli barang yang terjual</strong> dalam satu periode. Kata kuncinya ada dua: <em>langsung</em> dan <em>yang terjual</em>. Langsung artinya biaya yang memang dipakai untuk menghasilkan barang itu — bahan baku dan tenaga yang membuatnya. Yang terjual artinya hanya barang yang sudah laku yang dihitung; barang yang masih tersimpan di gudang belum masuk HPP, karena belum terjual.</p>
+<p>Untuk usaha makanan seperti Barokah, HPP per porsi adalah biaya bahan untuk satu porsi ditambah upah langsung orang yang membuatnya. Untuk toko atau apotek yang beli barang lalu jual lagi, HPP per barang adalah harga beli barang itu ditambah ongkos langsung sampai barang siap dijual (misalnya ongkir per barang). Untuk jasa seperti klinik, HPP per pasien adalah biaya langsung melayani satu pasien itu — bahan sekali pakai dan fee tenaga yang menangani.</p>
+<p>Rumus dasarnya sederhana dan akan dipakai sepanjang Minggu 2 ini:</p>
+<p><strong>HPP per unit = biaya langsung per unit</strong><br>
+<strong>Total HPP = HPP per unit × jumlah yang terjual</strong><br>
+<strong>Laba kotor = omzet − total HPP</strong></p>
+<p><strong>Bedanya dengan istilah mirip.</strong> Pertama, <strong>biaya variabel</strong> (M1H5): biaya variabel per porsi adalah <em>bahan utama</em> pembentuk HPP, tapi HPP lebih lengkap — HPP menambahkan upah langsung (dan biaya produksi langsung lain) di atas biaya bahan. Kedua, <strong>biaya tetap</strong> (M1H4): sewa tempat dan gaji admin TIDAK masuk HPP, karena biaya itu tetap dibayar walau tidak ada yang terjual. Ketiga, <strong>harga jual</strong>: itu harga yang dibayar pembeli; HPP adalah biaya yang dikeluarkan penjual. Selisih keduanya adalah <strong>laba kotor</strong> — uang yang tersisa sebelum membayar biaya tetap dan biaya operasional lain. Laba kotor inilah yang akan kita bedah di M2H2 besok.</p>
+<p>Satu rumus lagi yang wajib dipegang untuk usaha dagang (beli lalu jual): <strong>HPP = persediaan awal + pembelian − persediaan akhir</strong>. Artinya, kalau beli 300 botol tapi 100 botol masih tersimpan di rak, yang masuk HPP hanya 200 botol yang terjual. Barang yang masih di rak adalah aset (persediaan), bukan biaya — ini akan kita dalami di Minggu 5.</p>
+
+<h2>2. Tujuan belajar</h2>
+<p>Sesudah materi ini, Maestro bisa:</p>
+<p>1. Menjelaskan arti HPP dengan bahasa sederhana dan membedakannya dari biaya variabel, biaya tetap, dan harga jual.<br>
+2. Menghitung HPP per unit dan total HPP untuk usaha makanan, toko, maupun jasa — lengkap dengan langkah-langkahnya.<br>
+3. Menghitung laba kotor (omzet dikurangi total HPP) per unit dan per bulan, lalu memeriksa hitungannya dengan cara silang.<br>
+4. Menganalisis apa yang terjadi pada laba kotor bila harga bahan naik — dan memutuskan satu tindakan yang masuk akal (naikkan harga, ganti pemasok, atau terima margin lebih tipis) beserta alasannya.</p>
+
+<h2>3. Kenapa penting</h2>
+<p>HPP penting karena ia menentukan <strong>apakah setiap penjualan benar-benar menghasilkan uang atau justru diam-diam merugikan</strong>. Omzet yang besar bisa menipu: warung yang menjual 100 porsi sehari terlihat sukses, tapi kalau HPP per porsinya lebih besar daripada harga jualnya, setiap porsi yang terjual justru menambah kerugian — makin laris, makin rugi. Tanpa menghitung HPP, pemilik usaha tidak akan pernah tahu kapan ia sedang mensubsidi pembelinya sendiri.</p>
+<p>Kalau HPP diabaikan, tiga kesalahan besar hampir pasti terjadi. <strong>Pertama, harga jual ditetapkan dari perasaan.</strong> "Harga Rp15.000 kayaknya pas" — padahal HPP-nya Rp16.000, jadi setiap porsi merugi Rp1.000 tanpa disadari. <strong>Kedua, laba kotor dikira laba bersih.</strong> Pemilik melihat omzet dikurangi HPP lalu merasa sudah untung besar, padahal biaya tetap (sewa, gaji admin) belum dibayar — kita akan memisahkan ini di M2H3 dan M2H4. <strong>Ketiga, produk yang merugi tersembunyi di balik produk yang untung.</strong> Warung dengan 10 menu bisa tampak untung secara keseluruhan, padahal 2 menunya merugi dan "ditambal" oleh 8 menu lainnya. Hanya HPP per produk yang bisa membongkar ini.</p>
+<p>Sebaliknya, kalau HPP dihitung dengan benar per produk, pemilik usaha bisa menjawab pertanyaan paling penting dalam bisnis: menu mana yang paling menguntungkan? Berapa harga jual minimal supaya tidak rugi? Kalau pemasok menaikkan harga bahan, berapa harga jual baru yang harus dipasang? Dan untuk konsultan, HPP adalah pertanyaan diagnosa pertama saat memeriksa usaha klien — karena hampir semua masalah harga dan margin berakar di sini.</p>
+
+<h2>4. Contoh langkah demi langkah</h2>
+<h3>Contoh 1 — Kedai Bakso &amp; Mie Ayam "Barokah"</h3>
+<p>Kedai Barokah menjual bakso Rp15.000/porsi [ASUMSI], terjual rata-rata 80 porsi/hari [ASUMSI], buka 26 hari/bulan [ASUMSI]. Omzetnya Rp1.200.000/hari dan Rp31.200.000/bulan. Dari M1H5 kita sudah tahu biaya bahan per porsi Rp8.500. Sekarang kita lengkapi menjadi HPP.</p>
+<p><strong>Langkah 1 — Hitung biaya bahan langsung per porsi.</strong> Rincian dari M1H5 [ASUMSI]: daging dan bahan bakso Rp5.000, mie dan sayuran Rp1.500, bumbu dan kuah Rp1.000, gas dan air Rp500, mangkuk dan kemasan Rp500.</p>
+<p>Rp5.000 + Rp1.500 + Rp1.000 + Rp500 + Rp500 = <strong>Rp8.500 per porsi</strong>.</p>
+<p><strong>Langkah 2 — Hitung upah langsung per porsi.</strong> Barokah punya satu juru masak dengan gaji Rp3.120.000/bulan [ASUMSI]. Juru masak ini bekerja langsung membuat bakso, jadi gajinya adalah biaya langsung — bukan biaya tetap seperti gaji admin. Dalam sebulan terjual 80 porsi × 26 hari = 2.080 porsi. Maka upah langsung per porsi:</p>
+<p>Rp3.120.000 ÷ 2.080 porsi = <strong>Rp1.500 per porsi</strong>.</p>
+<p><strong>Langkah 3 — Hitung HPP per porsi.</strong></p>
+<p>Rp8.500 (bahan) + Rp1.500 (upah langsung) = <strong>Rp10.000 per porsi</strong>.</p>
+<p><strong>Langkah 4 — Hitung total HPP per bulan.</strong></p>
+<p>Rp10.000 × 80 porsi × 26 hari = Rp10.000 × 2.080 porsi = <strong>Rp20.800.000 per bulan</strong>.</p>
+<p><strong>Langkah 5 — Hitung laba kotor per bulan.</strong> Omzet Rp31.200.000 dikurangi total HPP Rp20.800.000:</p>
+<p>Rp31.200.000 − Rp20.800.000 = <strong>Rp10.400.000 per bulan</strong>.</p>
+<p><strong>Cek silang lewat angka per porsi:</strong> harga jual Rp15.000 dikurangi HPP Rp10.000 = <strong>Rp5.000 laba kotor per porsi</strong>. Kalikan dengan penjualan: Rp5.000 × 2.080 porsi = Rp10.400.000 per bulan. Sama persis dengan Langkah 5 — hitungannya konsisten.</p>
+<p><strong>Langkah 6 — Baca artinya.</strong> Dari setiap porsi Rp15.000, Rp10.000 "habis" untuk membuat porsi itu, dan Rp5.000 tersisa sebagai laba kotor. Uang Rp10.400.000 per bulan inilah yang harus menutup biaya tetap Barokah (Rp6.400.000/bulan [ASUMSI] dari M1H4) dan biaya lain — sisanya barulah laba bersih. Perhatikan: laba kotor ini sepertiga dari harga jual (Rp5.000 dari Rp15.000, sekitar 33%). Angka sepertiga ini nanti kita sebut <em>margin kotor</em> di M2H5.</p>
+
+<h3>Contoh 2 — Apotek "Sehat": HPP untuk usaha dagang</h3>
+<p>Apotek tidak membuat barang — ia membeli lalu menjual lagi. Di sini HPP dihitung dari harga beli, dan stok yang belum terjual tidak boleh masuk HPP.</p>
+<p><strong>Langkah 1 — Hitung HPP per botol.</strong> Apotek "Sehat" menjual satu merek vitamin [ASUMSI]: harga beli dari distributor Rp40.000/botol, ongkir yang dibebankan per botol Rp2.000, harga jual Rp60.000/botol.</p>
+<p>Rp40.000 + Rp2.000 = <strong>Rp42.000 HPP per botol</strong>.</p>
+<p><strong>Langkah 2 — Hitung berapa botol yang terjual.</strong> Catatan stok bulan ini [ASUMSI]: persediaan awal 100 botol, pembelian selama bulan ini 300 botol, persediaan akhir (masih di rak) 100 botol. Terjual = 100 + 300 − 100 = <strong>300 botol</strong>.</p>
+<p><strong>Langkah 3 — Hitung total HPP.</strong></p>
+<p>Rp42.000 × 300 botol = <strong>Rp12.600.000</strong>.</p>
+<p><strong>Langkah 4 — Hitung omzet dan laba kotor.</strong> Omzet: Rp60.000 × 300 = Rp18.000.000. Laba kotor: Rp18.000.000 − Rp12.600.000 = <strong>Rp5.400.000</strong>.</p>
+<p><strong>Cek silang:</strong> laba kotor per botol Rp60.000 − Rp42.000 = Rp18.000; Rp18.000 × 300 = Rp5.400.000. Konsisten.</p>
+<p><strong>Langkah 5 — Lihat jebakan yang dihindari.</strong> Kalau apotek menghitung HPP dari semua yang dibeli (400 botol), total HPP-nya jadi Rp16.800.000 dan laba kotor tampak hanya Rp1.200.000 — padahal 100 botol yang belum terjual masih ada di rak dan masih bisa dijual bulan depan. Kesalahan ini membuat usaha tampak hampir tidak untung, padahal stoknya masih bernilai Rp4.200.000. Inilah kenapa rumus "persediaan awal + pembelian − persediaan akhir" penting: HPP hanya menghitung yang sudah terjual.</p>
+
+<h2>5. Kasus tepi — bila hasil menyimpang</h2>
+<p><strong>Skenario: HPP lebih besar daripada harga jual.</strong> Misalkan pemasok daging menaikkan harga, sehingga biaya bahan Barokah naik dari Rp8.500 menjadi Rp14.500 per porsi [ASUMSI], sementara upah langsung tetap Rp1.500. HPP per porsi menjadi Rp16.000 — lebih besar daripada harga jual Rp15.000. Laba kotor per porsi: Rp15.000 − Rp16.000 = <strong>minus Rp1.000</strong>. Setiap porsi yang terjual menambah kerugian Rp1.000; terjual 2.080 porsi sebulan berarti rugi kotor Rp2.080.000 — sebelum membayar sewa dan gaji admin.</p>
+<p><strong>Cara membacanya:</strong> ini bukan situasi "tunggu saja, nanti juga membaik". Selama HPP di atas harga jual, tidak ada volume penjualan yang bisa menyelamatkan — makin laris, makin dalam kerugiannya. Tiga pilihan yang masuk akal: (1) naikkan harga jual di atas Rp16.000 — misal Rp18.000 — lalu periksa apakah pelanggan masih mau membeli; (2) cari pemasok bahan yang lebih murah atau ganti komposisi bahan tanpa merusak kualitas; (3) hentikan sementara menu itu dan fokus ke menu lain yang HPP-nya masih di bawah harga jual. Yang TIDAK boleh dilakukan adalah menutup kerugian ini dengan omzet menu lain secara diam-diam, karena itu menyembunyikan masalah, bukan menyelesaikannya.</p>
+
+<h2>6. Kesalahan umum</h2>
+<p><strong>1. Menyamakan HPP dengan semua biaya usaha.</strong> Sewa tempat, gaji admin, dan listrik kantor dimasukkan ke HPP. Akibatnya HPP membengkak, laba kotor tampak kecil, dan pemilik mengira usahanya hampir tidak untung — padahal yang salah hanya pengelompokannya. Ingat: HPP hanya biaya langsung membuat/membeli barang yang terjual.</p>
+<p><strong>2. Menghitung HPP dari semua yang dibeli, bukan yang terjual.</strong> Stok akhir ikut dihitung sebagai biaya. Akibatnya laba kotor tampak lebih kecil dari sebenarnya, dan pemilik bisa salah mengambil keputusan — misalnya menaikkan harga padahal tidak perlu — hanya karena stok di rak dihitung sebagai kerugian.</p>
+<p><strong>3. Lupa memasukkan upah langsung.</strong> Gaji juru masak atau fee tenaga yang membuat produk tidak dihitung, karena "kan sudah digaji bulanan". Akibatnya HPP terlalu kecil, laba kotor tampak besar, dan pemilik kaget saat uang kas tidak pernah cukup — karena upah itu nyata dibayarkan setiap bulan.</p>
+<p><strong>4. Satu angka HPP rata-rata untuk semua produk.</strong> Warung dengan 10 menu memakai satu HPP "kira-kira Rp10.000" untuk semuanya. Akibatnya menu yang sebenarnya merugi tersembunyi di balik menu yang untung, dan pemilik tidak pernah tahu menu mana yang harus diperbaiki atau dihentikan.</p>
+<p><strong>5. Harga bahan naik, HPP tidak pernah dihitung ulang.</strong> HPP dihitung sekali saat usaha baru buka, lalu tidak pernah diperbarui selama bertahun-tahun. Akibatnya harga jual ketinggalan dari kenaikan harga bahan, margin menipis pelan-pelan, dan pemilik baru sadar saat kas sudah menipis.</p>
+
+<h2>7. Modul pendamping — lembar catat HPP per unit</h2>
+<p>Salin tabel ini untuk satu produk. Isi kolom rupiahnya, jumlahkan, lalu hitung laba kotornya. Ulangi untuk setiap produk — jangan pakai satu tabel untuk semua menu.</p>
+<p><strong>Lembar Catat HPP — Produk: ______________ (harga jual per unit: Rp__________)</strong></p>
+<p>Biaya langsung per unit:<br>
+1. Bahan 1: ______________ Rp__________<br>
+2. Bahan 2: ______________ Rp__________<br>
+3. Bahan 3: ______________ Rp__________<br>
+4. Kemasan / perlengkapan langsung: Rp__________<br>
+5. Upah langsung (gaji pembuat ÷ jumlah unit sebulan): Rp__________<br>
+6. Ongkir / biaya langsung lain per unit: Rp__________<br>
+<strong>Total HPP per unit = Rp__________</strong><br>
+<strong>Laba kotor per unit = harga jual − HPP per unit = Rp__________</strong><br>
+<strong>Jumlah terjual sebulan: ______ unit → Total HPP = Rp__________ → Laba kotor sebulan = Rp__________</strong></p>
+<p>Aturan pakai: hitung ulang tabel ini setiap kali ada harga bahan yang berubah, atau minimal sebulan sekali. Kalau ada satu baris yang tidak bisa diisi karena datanya tidak ada, tulis "belum ada data" — jangan dikira-kira, karena angka kira-kira membuat seluruh HPP ikut kira-kira.</p>
+
+<h2>8. Materi konsultan — mendiagnosa HPP klien</h2>
+<p>Saat Maestro nanti memeriksa usaha klien, HPP adalah salah satu hal pertama yang ditanyakan. Pertanyaan diagnosanya:</p>
+<p>• "Untuk satu produk andalan Bapak/Ibu, berapa biaya bahannya per unit — dan berapa upah orang yang membuatnya?"<br>
+• "Bagaimana Bapak/Ibu mencatat pembelian bahan dan stok — ada catatannya, atau masih diingat-ingat?"<br>
+• "Kapan terakhir kali HPP dihitung ulang? Apakah sesudah pemasok terakhir menaikkan harga?"<br>
+• "Dari semua produk yang dijual, mana yang paling untung dan mana yang paling tipis — ada angkanya?"</p>
+<p><strong>Data yang harus diminta:</strong> daftar harga beli bahan 3 bulan terakhir, catatan stok awal dan akhir bulan, gaji tenaga yang terlibat langsung membuat produk, daftar harga jual per produk, dan jumlah unit terjual per produk sebulan terakhir.</p>
+<p><strong>Tanda bahaya yang dicari:</strong> pemilik tidak bisa menyebut HPP satu pun produknya; HPP dihitung "dari feeling" tanpa catatan; ada produk yang HPP-nya di atas harga jual tapi tetap dijual karena "ramai"; tidak ada catatan stok sehingga HPP tidak mungkin dihitung dengan benar; dan harga jual tidak pernah berubah padahal harga bahan sudah naik berkali-kali.</p>
+
+<div class="soal">
+<h2>9. Soal latihan + tugas praktik mini</h2>
+<p><strong>Soal latihan.</strong> Warung Ayam Geprek "Juara" menjual ayam geprek Rp13.000/porsi [ASUMSI]. Biaya bahan langsung Rp6.000/porsi [ASUMSI], upah langsung Rp1.500/porsi [ASUMSI]. Warung terjual rata-rata 70 porsi/hari [ASUMSI] dan buka 26 hari/bulan [ASUMSI].</p>
+<p>(a) Berapa HPP per porsi?<br>
+(b) Berapa total HPP Warung "Juara" per bulan?<br>
+(c) Berapa laba kotor per porsi dan per bulan?<br>
+(d) Misalkan harga bahan naik Rp1.000/porsi sehingga HPP per porsi menjadi Rp8.500, sementara harga jual dan jumlah terjual tetap. Berapa laba kotor per bulan yang baru — dan berapa penurunannya dari jawaban (c)? Keputusan apa yang akan Maestro ambil (naikkan harga jual / cari pemasok lebih murah / terima margin lebih tipis), dan kenapa? Tulis alasan Maestro.</p>
+<p>Jawab langkah demi langkah lewat WhatsApp ya, Maestro — tulis hitungannya satu per satu, jangan hanya angka akhirnya.</p>
+<p><strong>Tugas praktik mini (hari ini juga).</strong> Pilih 1 produk atau 1 layanan yang Maestro kenal baik — misalnya satu layanan klinik (scaling) atau satu menu warung langganan. Buat Lembar Catat HPP dari Bagian 7 untuk produk itu: tulis bahan/biaya langsung per unit dan upah langsungnya, hitung HPP per unit dan laba kotor per unitnya. Kirim hasilnya lewat WhatsApp — cukup tulis angka-angkanya.</p>
+</div>
+
+<div class="jelas">
+<h2>10. Cara menjelaskan ke orang lain</h2>
+<p>Kalau Maestro nanti mengajar topik ini di kelas bisnis, mulailah dari analogi yang sudah dikenal audiens: "Omzet itu seperti gaji kotor — angka besarnya belum tentu yang dibawa pulang. HPP itu seperti ongkos yang harus dikeluarkan dulu untuk mendapatkan gaji itu." Begitu audiens mengangguk, sambungkan ke warung: "Satu porsi bakso dijual Rp15.000, tapi untuk membuat satu porsi itu keluar bahan Rp8.500 dan upah juru masak Rp1.500. Jadi modal per porsinya Rp10.000 — dan baru Rp5.000 yang tersisa. Rp5.000 inilah yang nanti membayar sewa dan gaji admin, baru sisanya jadi untung."</p>
+<p>Kalimat pembuka yang bisa langsung dipakai mengajar: <strong>"Banyak usaha yang bangga dengan omzetnya, tapi tidak pernah menghitung berapa modal setiap barang yang ia jual. Hari ini kita belajar HPP — Harga Pokok Penjualan — yaitu biaya langsung untuk membuat atau membeli barang yang terjual. Kalau angka ini tidak diketahui, harga jual kita hanya tebakan."</strong> Lalu tutup dengan satu kalimat yang menempel di kepala audiens: "Harga jual dikurangi HPP adalah laba kotor — dan kalau HPP-nya lebih besar daripada harga jualnya, setiap barang yang laku justru menambah rugi, bukan menambah untung."</p>
+<p>Kalau ada peserta yang bertanya "kenapa sewa tidak masuk HPP?", jawab dengan jujur dan sederhana: "Karena sewa tetap dibayar walau warung tidak menjual satu porsi pun hari itu — sewa itu biaya tetap, dan ia dibayar dari laba kotor, bukan dari HPP. HPP hanya menghitung apa yang habis untuk membuat barang yang terjual." Jawaban ini sekaligus menyiapkan mereka untuk materi besok tentang laba kotor.</p>
+</div>
+
+<footer>Materi Belajar Maestro · Jawab soal latihannya lewat WhatsApp ya, Maestro.</footer>
+</div>
+</body>
+</html>
